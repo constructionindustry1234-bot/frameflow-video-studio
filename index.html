@@ -20,4 +20,4 @@ async function upload(file){if(!file||!currentUser)return;if(!/^video\/(mp4|quic
 $('#choose').onclick=()=>$('#file').click();$('#file').onchange=e=>upload(e.target.files[0]);const drop=$('#drop');drop.ondragover=e=>{e.preventDefault();drop.classList.add('over')};drop.ondragleave=()=>drop.classList.remove('over');drop.ondrop=e=>{e.preventDefault();drop.classList.remove('over');upload(e.dataTransfer.files[0])};db.auth.onAuthStateChange(()=>loadSession());authMode();loadSession();
 </script></body></html>
 
-<script type="module" src="./generator.js"></script>
+<script type="module" src="./runway-widget.js"></script>
